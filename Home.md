@@ -8,3 +8,5 @@ Welcome to the documentation of this repository! This repository contains the fo
 * [ToneGenerator extension](ToneGenerator)
 * [WeatherUnderground extension](WeatherUnderground)
 * [WolframAlpha]
+
+[WolframAlpha]
