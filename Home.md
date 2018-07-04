@@ -1,0 +1,10 @@
+Welcome to the documentation of this repository! This repository contains the following extensions
+* [AnyAPI  extension](anyapi.md)
+* [DistanceTools extension]()
+* [FileAlt extension]()
+* [I18n extension]()
+* [MathTools extension]()
+* [TinyDBTools extension](tinydb.md)
+* [Tone Generator extension]()
+* [Weather Underground extension]()
+* [WolframAlpha extension]()
