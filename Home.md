@@ -7,6 +7,4 @@ Welcome to the documentation of this repository! This repository contains the fo
 * [TinyDBTools extension](TinyDBTools)
 * [ToneGenerator extension](ToneGenerator)
 * [WeatherUnderground extension](WeatherUnderground)
-* [WolframAlpha]
-
-[WolframAlpha]
+* [WolframAlpha extension](WolframAlpha)
